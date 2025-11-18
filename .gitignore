@@ -1,0 +1,5 @@
+# Ignora o conteúdo da pasta reports
+reports/*
+
+# Mantém o arquivo .gitkeep (para a pasta existir no Git)
+!reports/.gitkeep
